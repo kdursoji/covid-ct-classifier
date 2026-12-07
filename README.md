@@ -78,6 +78,11 @@ Mixed precision is supported on MPS but was slower than float32 for this model i
 - macOS with Apple Silicon for GPU training. Other systems fall back to the CPU, which works but is much slower.
 - About 4 GB of disk space for the dataset
 
+
+### Dataset
+
+https://www.kaggle.com/datasets/azaemon/preprocessed-ct-scans-for-covid19
+
 ### Setup
 
 ```bash
